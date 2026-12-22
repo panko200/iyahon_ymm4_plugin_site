@@ -33,7 +33,7 @@
         "info": "開発者: saamon",
         "url": "https://booth.pm/ja/items/9118935",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "【YMM4】効率化パック 全７種｜テロップ編集・素材管理・字幕修正・テンプレート管理",
@@ -42,7 +42,7 @@
         "info": "開発者: kamonohashii",
         "url": "https://booth.pm/ja/items/9033978",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "YMM用 Spine立ち絵プラグイン",
@@ -96,7 +96,7 @@
         "info": "開発者: unyasan-dev",
         "url": "https://booth.pm/ja/items/9124283",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "手軽にポップアップ【YMM4対応】",
@@ -123,7 +123,7 @@
         "info": "開発者: qudan",
         "url": "https://booth.pm/ja/items/9044159",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "【YMM4】光源を置いて背景となじませる「LightRig」プラグイン",
@@ -267,7 +267,7 @@
         "info": "開発者: isinimisan",
         "url": "https://booth.pm/ja/items/9444978",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "YMM4 BPM同期プラグイン",
@@ -288,15 +288,6 @@
         "updated": "2025-10-03T16:20:55Z"
     },
     {
-        "title": "YMM4ウェーブテキストプラグイン",
-        "site": "BOOTH",
-        "author": "benikazura",
-        "info": "開発者: benikazura",
-        "url": "https://booth.pm/ja/items/5734530",
-        "tags": [],
-        "updated": "2023-09-23T03:08:15Z"
-    },
-    {
         "title": "YMM4アスペクト比自動調整プラグイン",
         "site": "BOOTH",
         "author": "benikazura",
@@ -304,6 +295,15 @@
         "url": "https://booth.pm/ja/items/7231141",
         "tags": [],
         "updated": "2025-03-21T18:29:01Z"
+    },
+    {
+        "title": "YMM4ウェーブテキストプラグイン",
+        "site": "BOOTH",
+        "author": "benikazura",
+        "info": "開発者: benikazura",
+        "url": "https://booth.pm/ja/items/5734530",
+        "tags": [],
+        "updated": "2023-09-23T03:08:15Z"
     },
     {
         "title": "YMM4非遅延描画プラグイン（旧 描画変換プラグイン）",
@@ -510,7 +510,7 @@
         "info": "開発者: soybeen",
         "url": "https://booth.pm/ja/items/9028821",
         "tags": [],
-        "updated": "2026-12-22T05:56:40Z"
+        "updated": "2026-12-22T18:55:06Z"
     },
     {
         "title": "【YMM4プラグイン】革命的！素材配置を爆速にするプラグイン 〜FileOpener〜",
@@ -555,7 +555,7 @@
         "info": "開発者: sodane001",
         "url": "https://booth.pm/ja/items/9201177",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "YMM4用オートキーフレーム",
@@ -564,16 +564,7 @@
         "info": "開発者: zundo",
         "url": "https://booth.pm/ja/items/9358706",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
-    },
-    {
-        "title": "【YMM4プラグイン】みゅしゃもにたー / MuchaMonitor",
-        "site": "BOOTH",
-        "author": "mucha0w0",
-        "info": "開発者: mucha0w0",
-        "url": "https://booth.pm/ja/items/8062515",
-        "tags": [],
-        "updated": "2026-01-18T21:00:22Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "【YMM4プラグイン】正多面体プラグイン",
@@ -583,6 +574,15 @@
         "url": "https://booth.pm/ja/items/8280208",
         "tags": [],
         "updated": "2026-04-08T05:49:12Z"
+    },
+    {
+        "title": "【YMM4プラグイン】みゅしゃもにたー / MuchaMonitor",
+        "site": "BOOTH",
+        "author": "mucha0w0",
+        "info": "開発者: mucha0w0",
+        "url": "https://booth.pm/ja/items/8062515",
+        "tags": [],
+        "updated": "2026-01-18T21:00:22Z"
     },
     {
         "title": "Cストック",
@@ -612,15 +612,6 @@
         "updated": "2026-01-14T06:24:54Z"
     },
     {
-        "title": "【YMM4プラグイン】画像ウィンドウ(フリーボード)",
-        "site": "BOOTH",
-        "author": "leftcomtroller",
-        "info": "開発者: leftcomtroller",
-        "url": "https://booth.pm/ja/items/8479645",
-        "tags": [],
-        "updated": "2026-06-19T22:53:37Z"
-    },
-    {
         "title": "YMM4ジェットカットプラグイン",
         "site": "BOOTH",
         "author": "rindai",
@@ -628,6 +619,15 @@
         "url": "https://booth.pm/ja/items/8098485",
         "tags": [],
         "updated": "2026-01-31T23:44:37Z"
+    },
+    {
+        "title": "【YMM4プラグイン】画像ウィンドウ(フリーボード)",
+        "site": "BOOTH",
+        "author": "leftcomtroller",
+        "info": "開発者: leftcomtroller",
+        "url": "https://booth.pm/ja/items/8479645",
+        "tags": [],
+        "updated": "2026-06-19T22:53:37Z"
     },
     {
         "title": "【YMM4】上レイヤーに合わせてテキスト配置プラグイン",
@@ -735,7 +735,7 @@
         "info": "開発者: tarutaru247",
         "url": "https://booth.pm/ja/items/9403450",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "YMM4 台本出力 プラグイン",
@@ -771,7 +771,7 @@
         "info": "開発者: lvup",
         "url": "https://booth.pm/ja/items/9304558",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "空白セリフ長さ補正 for YMM4",
@@ -798,16 +798,16 @@
         "info": "開発者: guggusu",
         "url": "https://booth.pm/ja/items/9106718",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
-        "title": "【YMM4】アイテム総数表示プラグイン",
+        "title": "「解説役が喋りすぎてない？キャラのセリフ比率を可視化するプラグイン」",
         "site": "BOOTH",
-        "author": "hidechan",
-        "info": "開発者: hidechan",
-        "url": "https://booth.pm/ja/items/8749883",
+        "author": "gojuhen",
+        "info": "開発者: gojuhen",
+        "url": "https://booth.pm/ja/items/8971191",
         "tags": [],
-        "updated": "2026-09-26T11:28:34Z"
+        "updated": "2026-12-16T03:55:16Z"
     },
     {
         "title": "【YMM4】図形フレーム装飾(図形枠)プラグイン",
@@ -817,6 +817,15 @@
         "url": "https://booth.pm/ja/items/8695263",
         "tags": [],
         "updated": "2026-09-06T13:33:04Z"
+    },
+    {
+        "title": "【YMM4】アイテム総数表示プラグイン",
+        "site": "BOOTH",
+        "author": "hidechan",
+        "info": "開発者: hidechan",
+        "url": "https://booth.pm/ja/items/8749883",
+        "tags": [],
+        "updated": "2026-09-26T11:28:34Z"
     },
     {
         "title": "YMM4 Template Placer プラグイン",
@@ -834,7 +843,7 @@
         "info": "開発者: akibiyori-plaza",
         "url": "https://booth.pm/ja/items/9275299",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "【YMM4】画面に自動フィットプラグイン",
@@ -843,7 +852,7 @@
         "info": "開発者: yuramoon",
         "url": "https://booth.pm/ja/items/9074317",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "拡張テンプレート V0.8.10",
@@ -853,15 +862,6 @@
         "url": "https://booth.pm/ja/items/8582846",
         "tags": [],
         "updated": "2026-07-27T13:54:09Z"
-    },
-    {
-        "title": "「解説役が喋りすぎてない？キャラのセリフ比率を可視化するプラグイン」",
-        "site": "BOOTH",
-        "author": "gojuhen",
-        "info": "開発者: gojuhen",
-        "url": "https://booth.pm/ja/items/8971191",
-        "tags": [],
-        "updated": "2026-12-16T03:55:16Z"
     },
     {
         "title": "画像自動切り出し_v1.0.0",
@@ -879,7 +879,7 @@
         "info": "開発者: hanahojin3sei",
         "url": "https://booth.pm/ja/items/9127715",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "Moto風切音低減 v0.2.0｜YMM4音声エフェクト【低域の風・振動】",
@@ -888,7 +888,7 @@
         "info": "開発者: warrobotsxyz",
         "url": "https://booth.pm/ja/items/9013667",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "【YMM4】オリジナル絵文字プラグイン",
@@ -897,7 +897,7 @@
         "info": "開発者: nisimodo",
         "url": "https://booth.pm/ja/items/9358080",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "マウス移動エフェクトプラグイン",
@@ -906,16 +906,7 @@
         "info": "開発者: azuk1",
         "url": "https://booth.pm/ja/items/9076171",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
-    },
-    {
-        "title": "【YMM4】表作成プラグイン",
-        "site": "BOOTH",
-        "author": "hidechan",
-        "info": "開発者: hidechan",
-        "url": "https://booth.pm/ja/items/8668923",
-        "tags": [],
-        "updated": "2026-08-27T23:04:34Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "【YMM4】描画位置(反転)プラグイン",
@@ -936,13 +927,22 @@
         "updated": "2026-11-06T22:55:12Z"
     },
     {
+        "title": "【YMM4】表作成プラグイン",
+        "site": "BOOTH",
+        "author": "hidechan",
+        "info": "開発者: hidechan",
+        "url": "https://booth.pm/ja/items/8668923",
+        "tags": [],
+        "updated": "2026-08-27T23:04:34Z"
+    },
+    {
         "title": "【YMM4】SHORT FIT｜ショート字幕の配置補助",
         "site": "BOOTH",
         "author": "kongan",
         "info": "開発者: kongan",
         "url": "https://booth.pm/ja/items/9273668",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "[YMM4プラグイン]CSVメイトv1.5.0",
@@ -960,7 +960,7 @@
         "info": "開発者: nisimodo",
         "url": "https://booth.pm/ja/items/9357702",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "YMM4Recorder",
@@ -969,7 +969,7 @@
         "info": "開発者: lvup",
         "url": "https://booth.pm/ja/items/9402143",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "本家読正 読み先決プラグイン",
@@ -978,7 +978,7 @@
         "info": "開発者: qudan",
         "url": "https://booth.pm/ja/items/9194651",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "S0miro チャットスタジオ｜YMM4用チャット演出プラグイン",
@@ -987,7 +987,7 @@
         "info": "開発者: s0miro-studio",
         "url": "https://booth.pm/ja/items/9341489",
         "tags": [],
-        "updated": "2026-12-22T05:56:42Z"
+        "updated": "2026-12-22T18:55:08Z"
     },
     {
         "title": "YukkuriMovieMaker4PluginSamples",
@@ -1326,18 +1326,6 @@
         "updated": "2026-06-23T08:06:09Z"
     },
     {
-        "title": "YMM4Whisper",
-        "site": "GitHub",
-        "author": "kotolin-sub",
-        "info": "開発者: kotolin-sub | 説明: YMM4で音声を囁き声にする音声プラグイン",
-        "url": "https://github.com/kotolin-sub/YMM4Whisper",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-audio-effect"
-        ],
-        "updated": "2025-03-28T12:33:27Z"
-    },
-    {
         "title": "AlphaFillEffect",
         "site": "GitHub",
         "author": "tetra-te",
@@ -1348,6 +1336,18 @@
             "ymm4-video-effect"
         ],
         "updated": "2025-06-13T12:52:04Z"
+    },
+    {
+        "title": "YMM4Whisper",
+        "site": "GitHub",
+        "author": "kotolin-sub",
+        "info": "開発者: kotolin-sub | 説明: YMM4で音声を囁き声にする音声プラグイン",
+        "url": "https://github.com/kotolin-sub/YMM4Whisper",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-audio-effect"
+        ],
+        "updated": "2025-03-28T12:33:27Z"
     },
     {
         "title": "YMM4PpS",
@@ -1374,18 +1374,6 @@
         "updated": "2026-03-26T08:40:30Z"
     },
     {
-        "title": "VectorMelt",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
-        "url": "https://github.com/panko200/VectorMelt",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-08-28T04:31:11Z"
-    },
-    {
         "title": "ymme-vscode-boilerplate",
         "site": "GitHub",
         "author": "InuInu2022",
@@ -1409,6 +1397,18 @@
             "ymm4-shape"
         ],
         "updated": "2025-08-22T10:31:46Z"
+    },
+    {
+        "title": "VectorMelt",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。データモッシュの成り損ないです。前フレームのデータを利用して、動きフレームのみを変更してぐちゃぐちゃに崩します。",
+        "url": "https://github.com/panko200/VectorMelt",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-08-28T04:31:11Z"
     },
     {
         "title": "YMM4-CapCut",
@@ -1518,18 +1518,6 @@
         "updated": "2026-09-19T15:09:43Z"
     },
     {
-        "title": "YMM4_ntsc-rs",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して、VHS風の加工をすることができるプラグインです。",
-        "url": "https://github.com/panko200/YMM4_ntsc-rs",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-03-18T16:27:43Z"
-    },
-    {
         "title": "Afterimage",
         "site": "GitHub",
         "author": "Dolphin-kun",
@@ -1540,6 +1528,18 @@
             "ymm4-video-effect"
         ],
         "updated": "2026-03-26T08:46:49Z"
+    },
+    {
+        "title": "YMM4_ntsc-rs",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。ntsc-rsを利用して、VHS風の加工をすることができるプラグインです。",
+        "url": "https://github.com/panko200/YMM4_ntsc-rs",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-03-18T16:27:43Z"
     },
     {
         "title": "Indicator",
@@ -1624,18 +1624,6 @@
         "updated": "2026-08-16T10:00:47Z"
     },
     {
-        "title": "SuperExcitingCloneEffect",
-        "site": "GitHub",
-        "author": "sinBetaKun",
-        "info": "開発者: sinBetaKun | 説明: 説明はありません",
-        "url": "https://github.com/sinBetaKun/SuperExcitingCloneEffect",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-11-30T04:07:41Z"
-    },
-    {
         "title": "ShuffleText",
         "site": "GitHub",
         "author": "Dolphin-kun",
@@ -1646,6 +1634,18 @@
             "ymm4-video-effect"
         ],
         "updated": "2025-06-09T03:27:06Z"
+    },
+    {
+        "title": "SuperExcitingCloneEffect",
+        "site": "GitHub",
+        "author": "sinBetaKun",
+        "info": "開発者: sinBetaKun | 説明: 説明はありません",
+        "url": "https://github.com/sinBetaKun/SuperExcitingCloneEffect",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-11-30T04:07:41Z"
     },
     {
         "title": "SampleReversePlaybackAudioEffectPlugin",
@@ -1723,7 +1723,7 @@
         "tags": [
             "ymm4-plugin"
         ],
-        "updated": "2026-08-24T12:30:53Z"
+        "updated": "2026-12-22T08:38:41Z"
     },
     {
         "title": "GlitchNoiseEffect",
@@ -1830,19 +1830,6 @@
         "updated": "2026-12-07T01:11:51Z"
     },
     {
-        "title": "YMM4TableShapePlugin",
-        "site": "GitHub",
-        "author": "InuInu2022",
-        "info": "開発者: InuInu2022 | 説明: ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
-        "url": "https://github.com/InuInu2022/YMM4TableShapePlugin",
-        "tags": [
-            "dotnet",
-            "ymm4-plugin",
-            "ymm4-shape"
-        ],
-        "updated": "2025-09-14T13:05:57Z"
-    },
-    {
         "title": "ymm4-plugin-TextBezier",
         "site": "GitHub",
         "author": "Salmon-P-0517",
@@ -1865,6 +1852,55 @@
             "ymm4-video-effect"
         ],
         "updated": "2026-08-17T08:00:37Z"
+    },
+    {
+        "title": "YMM4TableShapePlugin",
+        "site": "GitHub",
+        "author": "InuInu2022",
+        "info": "開発者: InuInu2022 | 説明: ゆっくりムービーメーカー4 (YMM4) 用の表を描ける図形プラグインです。",
+        "url": "https://github.com/InuInu2022/YMM4TableShapePlugin",
+        "tags": [
+            "dotnet",
+            "ymm4-plugin",
+            "ymm4-shape"
+        ],
+        "updated": "2025-09-14T13:05:57Z"
+    },
+    {
+        "title": "SpecifiedShowEffect",
+        "site": "GitHub",
+        "author": "tetra-te",
+        "info": "開発者: tetra-te | 説明: 再生時、一時停止時、出力時の不透明度を指定できる映像エフェクトプラグイン",
+        "url": "https://github.com/tetra-te/SpecifiedShowEffect",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2025-02-18T04:00:52Z"
+    },
+    {
+        "title": "RatioCropEffect",
+        "site": "GitHub",
+        "author": "tetra-te",
+        "info": "開発者: tetra-te | 説明: 比率で指定するクリッピングエフェクト",
+        "url": "https://github.com/tetra-te/RatioCropEffect",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-03-01T21:58:22Z"
+    },
+    {
+        "title": "YMM4-ImageOutputEffect",
+        "site": "GitHub",
+        "author": "tenkonta",
+        "info": "開発者: tenkonta | 説明: アイテムを個別で出力できるYMM4映像エフェクトです。",
+        "url": "https://github.com/tenkonta/YMM4-ImageOutputEffect",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-01-13T12:28:04Z"
     },
     {
         "title": "ymm4-plugin-document",
@@ -1907,42 +1943,6 @@
             "ymm4-video-effect"
         ],
         "updated": "2026-12-06T23:19:39Z"
-    },
-    {
-        "title": "SpecifiedShowEffect",
-        "site": "GitHub",
-        "author": "tetra-te",
-        "info": "開発者: tetra-te | 説明: 再生時、一時停止時、出力時の不透明度を指定できる映像エフェクトプラグイン",
-        "url": "https://github.com/tetra-te/SpecifiedShowEffect",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2025-02-18T04:00:52Z"
-    },
-    {
-        "title": "RatioCropEffect",
-        "site": "GitHub",
-        "author": "tetra-te",
-        "info": "開発者: tetra-te | 説明: 比率で指定するクリッピングエフェクト",
-        "url": "https://github.com/tetra-te/RatioCropEffect",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-03-01T21:58:22Z"
-    },
-    {
-        "title": "YMM4-ImageOutputEffect",
-        "site": "GitHub",
-        "author": "tenkonta",
-        "info": "開発者: tenkonta | 説明: アイテムを個別で出力できるYMM4映像エフェクトです。",
-        "url": "https://github.com/tenkonta/YMM4-ImageOutputEffect",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-01-13T12:28:04Z"
     },
     {
         "title": "PresetStudio",
@@ -2317,6 +2317,30 @@
         "updated": "2026-12-04T18:41:23Z"
     },
     {
+        "title": "Pseudo3DExtrusion",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、画像を奥に押し出します。",
+        "url": "https://github.com/panko200/Pseudo3DExtrusion",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-07-26T08:15:07Z"
+    },
+    {
+        "title": "LoopOverlayAssist",
+        "site": "GitHub",
+        "author": "Hashibutogarasu",
+        "info": "開発者: Hashibutogarasu | 説明: ループ開始地点を発見しやすくするプラグインです",
+        "url": "https://github.com/Hashibutogarasu/LoopOverlayAssist",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-01-25T10:40:21Z"
+    },
+    {
         "title": "YMM4AudioDelayPlugin",
         "site": "GitHub",
         "author": "kotolin-sub",
@@ -2355,30 +2379,6 @@
         "updated": "2026-12-19T06:40:19Z"
     },
     {
-        "title": "Pseudo3DExtrusion",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、画像を奥に押し出します。",
-        "url": "https://github.com/panko200/Pseudo3DExtrusion",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-07-26T08:15:07Z"
-    },
-    {
-        "title": "LoopOverlayAssist",
-        "site": "GitHub",
-        "author": "Hashibutogarasu",
-        "info": "開発者: Hashibutogarasu | 説明: ループ開始地点を発見しやすくするプラグインです",
-        "url": "https://github.com/Hashibutogarasu/LoopOverlayAssist",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-01-25T10:40:21Z"
-    },
-    {
         "title": "ElasticBezierEasing",
         "site": "GitHub",
         "author": "leftcontroller0518",
@@ -2402,6 +2402,18 @@
         "updated": "2026-02-14T08:35:53Z"
     },
     {
+        "title": "CrossingScreen",
+        "site": "GitHub",
+        "author": "benikazura",
+        "info": "開発者: benikazura | 説明: 画面の端から端に移動させるYMM4用映像エフェクトプラグインです。",
+        "url": "https://github.com/benikazura/CrossingScreen",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-12-02T13:31:33Z"
+    },
+    {
         "title": "TilingPlus",
         "site": "GitHub",
         "author": "leftcontroller0518",
@@ -2415,16 +2427,16 @@
         "updated": "2026-12-19T00:55:44Z"
     },
     {
-        "title": "CrossingScreen",
+        "title": "EffectTrigger",
         "site": "GitHub",
-        "author": "benikazura",
-        "info": "開発者: benikazura | 説明: 画面の端から端に移動させるYMM4用映像エフェクトプラグインです。",
-        "url": "https://github.com/benikazura/CrossingScreen",
+        "author": "Dolphin-kun",
+        "info": "開発者: Dolphin-kun | 説明: YMM4に映像エフェクト「エフェクトトリガー」を追加します。",
+        "url": "https://github.com/Dolphin-kun/EffectTrigger",
         "tags": [
             "ymm4-plugin",
             "ymm4-video-effect"
         ],
-        "updated": "2026-12-02T13:31:33Z"
+        "updated": "2026-11-27T01:41:00Z"
     },
     {
         "title": "BpmSync",
@@ -2437,18 +2449,6 @@
             "ymm4-video-effect"
         ],
         "updated": "2026-12-02T14:28:09Z"
-    },
-    {
-        "title": "EffectTrigger",
-        "site": "GitHub",
-        "author": "Dolphin-kun",
-        "info": "開発者: Dolphin-kun | 説明: YMM4に映像エフェクト「エフェクトトリガー」を追加します。",
-        "url": "https://github.com/Dolphin-kun/EffectTrigger",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-11-27T01:41:00Z"
     },
     {
         "title": "AntiphaseAudioEffect",
@@ -2510,16 +2510,28 @@
         "updated": "2026-03-03T14:27:45Z"
     },
     {
-        "title": "CameraPath",
+        "title": "DrawingSettingsEffect",
         "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。映像エフェクト内に3Dパスを編集できる3Dプレビューを内蔵しており、そこから3Dパスを操作して、そのパスに沿ってカメラが移動するようになります。カメラ値を変えているため、ほかのエフェクトとの相性問題は大丈夫なはずです。",
-        "url": "https://github.com/panko200/CameraPath",
+        "author": "HAIsanGames813",
+        "info": "開発者: HAIsanGames813 | 説明: 基本的な描画設定ができる「描画設定」エフェクトを追加するプラグイン",
+        "url": "https://github.com/HAIsanGames813/DrawingSettingsEffect",
         "tags": [
             "ymm4-plugin",
             "ymm4-video-effect"
         ],
-        "updated": "2026-12-02T09:25:05Z"
+        "updated": "2025-12-24T09:28:23Z"
+    },
+    {
+        "title": "WaveOutput",
+        "site": "GitHub",
+        "author": "Megria-Scarlet",
+        "info": "開発者: Megria-Scarlet | 説明: YMM4の動画出力の項目に[WAV 出力]を追加します。",
+        "url": "https://github.com/Megria-Scarlet/WaveOutput",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-writer"
+        ],
+        "updated": "2026-11-02T09:34:33Z"
     },
     {
         "title": "LineMarchEffect",
@@ -2571,30 +2583,6 @@
         "updated": "2026-11-02T13:49:53Z"
     },
     {
-        "title": "DrawingSettingsEffect",
-        "site": "GitHub",
-        "author": "HAIsanGames813",
-        "info": "開発者: HAIsanGames813 | 説明: 基本的な描画設定ができる「描画設定」エフェクトを追加するプラグイン",
-        "url": "https://github.com/HAIsanGames813/DrawingSettingsEffect",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2025-12-24T09:28:23Z"
-    },
-    {
-        "title": "WaveOutput",
-        "site": "GitHub",
-        "author": "Megria-Scarlet",
-        "info": "開発者: Megria-Scarlet | 説明: YMM4の動画出力の項目に[WAV 出力]を追加します。",
-        "url": "https://github.com/Megria-Scarlet/WaveOutput",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-writer"
-        ],
-        "updated": "2026-11-02T09:34:33Z"
-    },
-    {
         "title": "Lightweightoutline",
         "site": "GitHub",
         "author": "panko200",
@@ -2641,6 +2629,18 @@
             "ymm4-plugin"
         ],
         "updated": "2026-11-19T23:09:16Z"
+    },
+    {
+        "title": "CameraPath",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。映像エフェクト内に3Dパスを編集できる3Dプレビューを内蔵しており、そこから3Dパスを操作して、そのパスに沿ってカメラが移動するようになります。カメラ値を変えているため、ほかのエフェクトとの相性問題は大丈夫なはずです。",
+        "url": "https://github.com/panko200/CameraPath",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-12-02T09:25:05Z"
     },
     {
         "title": "WeightControlPlugin",
@@ -2712,7 +2712,7 @@
         "tags": [
             "ymm4-plugin"
         ],
-        "updated": "2026-11-25T10:23:12Z"
+        "updated": "2026-12-22T15:48:26Z"
     },
     {
         "title": "OutlineT",
@@ -3094,18 +3094,6 @@
         "updated": "2026-12-04T18:51:31Z"
     },
     {
-        "title": "EncodeNavi",
-        "site": "GitHub",
-        "author": "Dolphin-kun",
-        "info": "開発者: Dolphin-kun | 説明: YMM4でタイムラインの素材を調べて目的に合った動画出力の設定を提案するツールプラグインです。",
-        "url": "https://github.com/Dolphin-kun/EncodeNavi",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-tool"
-        ],
-        "updated": "2026-12-20T06:59:52Z"
-    },
-    {
         "title": "colorpicker_plus",
         "site": "GitHub",
         "author": "leftcontroller0518",
@@ -3115,6 +3103,18 @@
             "ymm4-plugin"
         ],
         "updated": "2026-12-18T07:34:41Z"
+    },
+    {
+        "title": "EncodeNavi",
+        "site": "GitHub",
+        "author": "Dolphin-kun",
+        "info": "開発者: Dolphin-kun | 説明: YMM4でタイムラインの素材を調べて目的に合った動画出力の設定を提案するツールプラグインです。",
+        "url": "https://github.com/Dolphin-kun/EncodeNavi",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-tool"
+        ],
+        "updated": "2026-12-22T12:19:58Z"
     },
     {
         "title": "UsedMediaFinderPlugin",
@@ -3141,18 +3141,6 @@
         "updated": "2026-02-27T13:57:52Z"
     },
     {
-        "title": "TimelineArt",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、画像を入力することで、タイムライン上にその画像を表現することができるようになります。",
-        "url": "https://github.com/panko200/TimelineArt",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-tool"
-        ],
-        "updated": "2026-03-19T17:50:58Z"
-    },
-    {
         "title": "YMM4SimpleGraphingfunctions",
         "site": "GitHub",
         "author": "panko200",
@@ -3163,6 +3151,18 @@
             "ymm4-shape"
         ],
         "updated": "2026-03-15T05:54:52Z"
+    },
+    {
+        "title": "TimelineArt",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM$で動くツールプラグインです。エイプリルフールプラグインです。ツールを追加し、画像を入力することで、タイムライン上にその画像を表現することができるようになります。",
+        "url": "https://github.com/panko200/TimelineArt",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-tool"
+        ],
+        "updated": "2026-03-19T17:50:58Z"
     },
     {
         "title": "OutlineExtension",
@@ -3189,6 +3189,43 @@
         "updated": "2026-12-20T05:26:28Z"
     },
     {
+        "title": "TemplateWithPreviewByHAIsan",
+        "site": "GitHub",
+        "author": "HAIsanGames813",
+        "info": "開発者: HAIsanGames813 | 説明: プレビュー付きのプリセット(テキスト/エフェクト/テンプレート)と素材ライブラリを利用できるようにするプラグインのハイさんバージョンです",
+        "url": "https://github.com/HAIsanGames813/TemplateWithPreviewByHAIsan",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-tool"
+        ],
+        "updated": "2026-11-08T09:17:02Z"
+    },
+    {
+        "title": "ProjectionSettings",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、カメラの焦点距離の変更や、平行投影への変更ができるようになります。",
+        "url": "https://github.com/panko200/ProjectionSettings",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-04-23T15:42:09Z"
+    },
+    {
+        "title": "SlopeBlur",
+        "site": "GitHub",
+        "author": "leftcontroller0518",
+        "info": "開発者: leftcontroller0518 | 説明: YMM4のSlopeBlurプラグイン",
+        "url": "https://github.com/leftcontroller0518/SlopeBlur",
+        "tags": [
+            "ymm4",
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-09-21T02:42:01Z"
+    },
+    {
         "title": "madoka",
         "site": "GitHub",
         "author": "zexium-org",
@@ -3205,19 +3242,7 @@
             "neoutl",
             "freya-nle"
         ],
-        "updated": "2026-12-14T22:25:54Z"
-    },
-    {
-        "title": "TemplateWithPreviewByHAIsan",
-        "site": "GitHub",
-        "author": "HAIsanGames813",
-        "info": "開発者: HAIsanGames813 | 説明: プレビュー付きのプリセット(テキスト/エフェクト/テンプレート)と素材ライブラリを利用できるようにするプラグインのハイさんバージョンです",
-        "url": "https://github.com/HAIsanGames813/TemplateWithPreviewByHAIsan",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-tool"
-        ],
-        "updated": "2026-11-08T09:17:02Z"
+        "updated": "2026-12-22T12:19:49Z"
     },
     {
         "title": "CustomThemePresetAddon",
@@ -3281,31 +3306,6 @@
         "updated": "2026-02-27T13:55:59Z"
     },
     {
-        "title": "ProjectionSettings",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。カメラ値を使用して、カメラの焦点距離の変更や、平行投影への変更ができるようになります。",
-        "url": "https://github.com/panko200/ProjectionSettings",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-04-23T15:42:09Z"
-    },
-    {
-        "title": "SlopeBlur",
-        "site": "GitHub",
-        "author": "leftcontroller0518",
-        "info": "開発者: leftcontroller0518 | 説明: YMM4のSlopeBlurプラグイン",
-        "url": "https://github.com/leftcontroller0518/SlopeBlur",
-        "tags": [
-            "ymm4",
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-09-21T02:42:01Z"
-    },
-    {
         "title": "Pseudo3DSphere",
         "site": "GitHub",
         "author": "panko200",
@@ -3352,6 +3352,30 @@
             "ymm4-plugin"
         ],
         "updated": "2026-12-08T10:16:26Z"
+    },
+    {
+        "title": "ColorTemperatureCorrection",
+        "site": "GitHub",
+        "author": "panko200",
+        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。色温度を変えられます。何故か標準機能にない(と思われる)ので作りました。",
+        "url": "https://github.com/panko200/ColorTemperatureCorrection",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-07-10T11:03:27Z"
+    },
+    {
+        "title": "TextEditingInPreviewPlugin",
+        "site": "GitHub",
+        "author": "HAIsanGames813",
+        "info": "開発者: HAIsanGames813 | 説明: プレビュー上のテキストをダブルクリックすることでテキスト編集モードに入れるようにするプラグインです",
+        "url": "https://github.com/HAIsanGames813/TextEditingInPreviewPlugin",
+        "tags": [
+            "ymm4-plugin",
+            "ymm4-video-effect"
+        ],
+        "updated": "2026-10-24T09:02:22Z"
     },
     {
         "title": "NineSlice",
@@ -3402,41 +3426,6 @@
         "updated": "2026-02-27T13:57:24Z"
     },
     {
-        "title": "ColorTemperatureCorrection",
-        "site": "GitHub",
-        "author": "panko200",
-        "info": "開発者: panko200 | 説明: YMM4で動く映像エフェクトプラグインです。色温度を変えられます。何故か標準機能にない(と思われる)ので作りました。",
-        "url": "https://github.com/panko200/ColorTemperatureCorrection",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-07-10T11:03:27Z"
-    },
-    {
-        "title": "TextEditingInPreviewPlugin",
-        "site": "GitHub",
-        "author": "HAIsanGames813",
-        "info": "開発者: HAIsanGames813 | 説明: プレビュー上のテキストをダブルクリックすることでテキスト編集モードに入れるようにするプラグインです",
-        "url": "https://github.com/HAIsanGames813/TextEditingInPreviewPlugin",
-        "tags": [
-            "ymm4-plugin",
-            "ymm4-video-effect"
-        ],
-        "updated": "2026-10-24T09:02:22Z"
-    },
-    {
-        "title": "YMM4_FontChanger",
-        "site": "GitHub",
-        "author": "leftcontroller0518",
-        "info": "開発者: leftcontroller0518 | 説明: YMM4のシステムフォントを変更するプラグイン。",
-        "url": "https://github.com/leftcontroller0518/YMM4_FontChanger",
-        "tags": [
-            "ymm4-plugin"
-        ],
-        "updated": "2026-09-18T22:52:06Z"
-    },
-    {
         "title": "YMM4-2DCamera",
         "site": "GitHub",
         "author": "bluemistel",
@@ -3462,5 +3451,16 @@
             "ymm4-tool"
         ],
         "updated": "2026-11-03T23:37:22Z"
+    },
+    {
+        "title": "YMM4PlaybackTimingPlugin",
+        "site": "GitHub",
+        "author": "sola5866",
+        "info": "開発者: sola5866 | 説明: YMM4のプレビュー再生タイミングを調整してフレームレートを向上させるプラグイン",
+        "url": "https://github.com/sola5866/YMM4PlaybackTimingPlugin",
+        "tags": [
+            "ymm4-plugin"
+        ],
+        "updated": "2026-12-03T14:21:31Z"
     }
 ]
